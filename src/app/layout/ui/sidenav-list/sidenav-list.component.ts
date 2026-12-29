@@ -20,6 +20,7 @@ import { RouterModule } from "@angular/router";
     
   ],
   templateUrl: './sidenav-list.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './sidenav-list.component.scss',
 })
 export class SidenavListComponent {

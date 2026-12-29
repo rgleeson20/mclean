@@ -12,6 +12,7 @@ import { HeaderComponent } from './ui/header/header.component';
     HeaderComponent
   ],
   templateUrl: './layout.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './layout.component.scss',
 })
 export class LayoutComponent { }

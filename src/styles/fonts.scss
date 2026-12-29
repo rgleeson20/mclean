@@ -22,7 +22,7 @@
     font-style: italic;
 }
 
-$hero: mat.define-typography-level(
+$hero: mat.m2-define-typography-level(
   $font-family: Glacial Indifference,
   $font-weight: bold,
   $font-size: 112px,
@@ -30,7 +30,7 @@ $hero: mat.define-typography-level(
   $letter-spacing: .2em,
 );
 
-$hero-sub: mat.define-typography-level(
+$hero-sub: mat.m2-define-typography-level(
   $font-family: Glacial Indifference,
   $font-weight: bold,
   $font-size: 88px,
@@ -38,7 +38,7 @@ $hero-sub: mat.define-typography-level(
   $letter-spacing: .2em,
 );
 
-$hero-2: mat.define-typography-level(
+$hero-2: mat.m2-define-typography-level(
   $font-family: Glacial Indifference,
   $font-weight: bold,
   $font-size: 77px,
@@ -46,7 +46,7 @@ $hero-2: mat.define-typography-level(
   $letter-spacing: .2em,
 );
 
-$hero-sub-2: mat.define-typography-level(
+$hero-sub-2: mat.m2-define-typography-level(
   $font-family: Glacial Indifference,
   $font-weight: bold,
   $font-size: 68px,
@@ -54,7 +54,7 @@ $hero-sub-2: mat.define-typography-level(
   $letter-spacing: .2em,
 );
 
-$header-1: mat.define-typography-level(
+$header-1: mat.m2-define-typography-level(
   $font-family: Glacial Indifference,
   $font-weight: bold,
   $font-size: 35px,
@@ -62,7 +62,7 @@ $header-1: mat.define-typography-level(
   $letter-spacing: normal,
 );
 
-$header-2: mat.define-typography-level(
+$header-2: mat.m2-define-typography-level(
   $font-family: Glacial Indifference,
   $font-weight: bold,
   $font-size: 30px,
@@ -71,7 +71,7 @@ $header-2: mat.define-typography-level(
 );
 
 
-$typography: mat.define-typography-config(
+$typography: mat.m2-define-typography-config(
   $font-family: 'Roboto, "Helvetica Neue", sans-serif',
   $headline-1: $hero,
   $headline-2: $hero-sub,
