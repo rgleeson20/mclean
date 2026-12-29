@@ -19,6 +19,7 @@ import { SkillsComponent } from '../shared/components/skills/skills.component';
   standalone: true,
   imports: [CommonModule, GalleryComponent, SkillsComponent],
   templateUrl: './home.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './home.component.scss',
 })
 export class HomeComponent implements OnInit, OnDestroy {

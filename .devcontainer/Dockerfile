@@ -1,5 +1,5 @@
-ARG VARIANT="20-bullseye"
-FROM mcr.microsoft.com/devcontainers/typescript-node:1-20-bullseye
+ARG VARIANT="22-bookworm"
+FROM mcr.microsoft.com/devcontainers/typescript-node:4-22-bookworm
 
 USER node
 

@@ -1,4 +1,3 @@
-@use "sass:map";
 @use '@angular/material' as mat;
 
 @import 'variables';
@@ -39,49 +38,24 @@ $mclean-palette: (
 );
 
 // Define the theme.
-$primary: mat.define-palette($mclean-palette, 300, 600, A700);
+$primary: mat.m2-define-palette($mclean-palette, 300, 600, A700);
 
-$mclean-theme: mat.define-light-theme((
+$mclean-theme: mat.m2-define-light-theme((
   color: (
     primary: $primary,
-    accent: mat.define-palette(mat.$blue-grey-palette, 500),
+    accent: mat.m2-define-palette(mat.$m2-blue-grey-palette, 500),
     typography: $typography
   )
 ));
 
-// Set custom background color
-$custom-background: map-get($mclean-theme, 'background');
-$custom-background: map_merge($custom-background, ('background': $background-color));
-$color-map: map.get($mclean-theme, 'color');
-$modified-color-map: map.merge($color-map, ('background': $custom-background));
-$mclean-theme: map.merge($mclean-theme, ('color': $modified-color-map));
-
-
-
-@function my-mat-light-theme-foreground($color) {
-    @return (
-        base:              $color,
-        divider:           $color,
-        dividers:          $color,
-        disabled:          rgba($color, 0.38),
-        disabled-button:   rgba($color, 0.38),
-        disabled-text:     rgba($color, 0.38),
-        hint-text:         rgba($color, 0.38),
-        secondary-text:    rgba($color, 0.54),
-        icon:              rgba($color, 0.54),
-        icons:             rgba($color, 0.54),
-        text:              rgba($color, 0.87),
-        slider-off:        rgba($color, 0.26),
-        slider-off-active: rgba($color, 0.38),
-        slider-min:        rgba($color, 0.38)
-    );
-};
-
-$white-foreground: my-mat-light-theme-foreground(white);
-$mclean-theme: map-merge($mclean-theme, (foreground: $white-foreground));
-
-@debug $mclean-theme;
-
 // Include all theme styles for the components.
 @include mat.all-component-themes($mclean-theme);
 
+// Set custom background color. Material no longer reads patched theme maps, so
+// override the tokens it exposes instead.
+@include mat.app-background();
+@include mat.sidenav-overrides((content-background-color: $background-color));
+
+html {
+  --mat-app-background-color: #{$background-color};
+}

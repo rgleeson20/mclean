@@ -12,6 +12,7 @@ import { NgxMasonryModule, NgxMasonryOptions, NgxMasonryComponent } from 'ngx-ma
   standalone: true,
   imports: [CommonModule, RouterLink, NgxMasonryModule],
   templateUrl: './gallery.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './gallery.component.scss',
 })
 export class GalleryComponent implements OnInit {

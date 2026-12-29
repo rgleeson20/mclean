@@ -11,6 +11,7 @@ import {
   standalone: true,
   imports: [CommonModule],
   templateUrl: './timeline-entry.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './timeline-entry.component.scss',
 })
 export class TimelineEntryComponent {
