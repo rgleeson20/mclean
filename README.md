@@ -14,6 +14,12 @@ Run `ng generate component component-name` to generate a new component. You can 
 
 Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
 
+## Deployment
+
+The `Build and deploy` GitHub Actions workflow builds every pull request, and deploys `main` to [meganmclean.co.uk](https://meganmclean.co.uk) on every push. To redeploy without a new commit, run the workflow on `main` from the Actions tab.
+
+This needs the GitHub Pages source (Settings > Pages) set to **GitHub Actions**. The custom domain is also configured there. With that source, `npm run deploy` only updates the `gh-pages` branch and does not change the live site.
+
 ## Running unit tests
 
 Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
